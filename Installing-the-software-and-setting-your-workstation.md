@@ -1,5 +1,3 @@
-# Installing the software and setting your workstation
-
 ## Installation
 
 Installing everything is also pretty quick. As told in the main page, we need to use ROS and thus need to configure our ROS workspace :
