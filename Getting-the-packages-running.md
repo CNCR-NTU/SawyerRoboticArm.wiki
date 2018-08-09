@@ -1,5 +1,3 @@
-# Getting the packages running
-
 Again, we tried to make your life simpler. See the following for the installation and the use of the packages : 
 
 ## Installation
