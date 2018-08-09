@@ -1,5 +1,3 @@
-# Setting the robot
-
 In this page, we will see how to connect the robot to your computer and get everything ready for the next step.
 
 This is very straightforward, as there are only a few simple steps to set everything. Follow these little checklist : 
