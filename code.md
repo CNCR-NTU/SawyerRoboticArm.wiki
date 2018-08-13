@@ -1,3 +1,5 @@
+
+```
 #choose color blue    
     colorLower = np.array(boundaries[1][0], dtype = "uint8")
     colorUpper = np.array(boundaries[1][1], dtype = "uint8")
@@ -82,3 +84,4 @@
         # them
         if pts_right[i - 1] is None or pts_right[i] is None:
             continue
+```
