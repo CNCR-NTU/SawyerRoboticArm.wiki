@@ -1,5 +1,11 @@
 
 ```
+boundaries = [
+	([17, 15, 100], [50, 56, 200]), #red
+	([40, 31, 4], [220, 255, 255]), # blue
+	([25, 146, 190], [62, 174, 250]), #yellow
+	([103, 86, 65], [145, 133, 128])] #gray
+
 #choose color blue    
     colorLower = np.array(boundaries[1][0], dtype = "uint8")
     colorUpper = np.array(boundaries[1][1], dtype = "uint8")
