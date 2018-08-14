@@ -1,0 +1,1 @@
+In this page, we will explain what is each script doing and how to properly use them. These scripts are already commented in the code itself, and this documentation is compiled in the HTML page created with Doxygen you can find in the **doc** folder.
