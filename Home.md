@@ -11,4 +11,6 @@ Go on these pages to find out more about :
 
 Each page contains a troubleshooting section related to the topic of the page. If your problem cannot be found on the right page, you can contact a member of the project's team at the following email address : 
 * Quentin Olivier (initial maintainer) : quentin.olivier1996@gmail.com
-* Pedro Machado : 
+* Pedro Machado : pedro.baptistamachado@ntu.ac.uk
+* Sabrina Frohn :  
+* Hannes Thielke : 
