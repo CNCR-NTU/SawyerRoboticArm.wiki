@@ -9,9 +9,10 @@ Go on these pages to find out more about :
 * Using the scripts
 * Communication and useful ROS topics
 * Writing your own scripts
+* Troubleshooting
 
-Each page contains a troubleshooting section related to the topic of the page. If your problem cannot be found on the right page, you can contact a member of the project's team at the following email address : 
+The **Troubleshooting** page contains informations regarding the most common errors that occurred during our project and is thus not complete. If your problem cannot be found, you can contact a member of the project's team at the following email address : 
 * Quentin Olivier (initial maintainer) : quentin.olivier1996@gmail.com
 * Pedro Machado : pedro.baptistamachado@ntu.ac.uk
-* Sabrina Frohn :  
-* Hannes Thielke : 
+* Sabrina Frohn : sabrina.sabrina@ntu.ac.uk
+* Hannes Thielke : hannes.thielk@ntu.ac.uk
