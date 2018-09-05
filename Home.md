@@ -15,4 +15,4 @@ The **Troubleshooting** page contains informations regarding the most common err
 * Quentin Olivier (initial maintainer) : quentin.olivier1996@gmail.com
 * Pedro Machado : pedro.baptistamachado@ntu.ac.uk
 * Sabrina Frohn : sabrina.sabrina@ntu.ac.uk
-* Hannes Thielke : hannes.thielk@ntu.ac.uk
+* Hannes Thielke : hannes.thielke@ntu.ac.uk
