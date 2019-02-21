@@ -11,8 +11,6 @@ Go on these pages to find out more about :
 * Writing your own scripts
 * Troubleshooting
 
-The **Troubleshooting** page contains informations regarding the most common errors that occurred during our project and is thus not complete. If your problem cannot be found, you can contact a member of the project's team at the following email address : 
-* Quentin Olivier (initial maintainer) : quentin.olivier1996@gmail.com
+The **Troubleshooting** page contains information regarding the most common errors that occurred during our project and is thus not complete. If your problem cannot be found, you can contact a member of the project's team at the following email address : 
+* Nikesh Lama: nikesh.lama@ntu.ac.uk
 * Pedro Machado : pedro.baptistamachado@ntu.ac.uk
-* Sabrina Frohn : sabrina.sabrina@ntu.ac.uk
-* Hannes Thielke : hannes.thielke@ntu.ac.uk
