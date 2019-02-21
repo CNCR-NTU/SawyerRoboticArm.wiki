@@ -1,1 +1,1 @@
-2019 (c) CNCR@NTU - GPLv3 license
+2019 (c) CNCR@NTU, GPLv3 license
