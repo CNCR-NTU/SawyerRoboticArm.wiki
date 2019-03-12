@@ -10,6 +10,7 @@ Go on these pages to find out more about :
 * Communication and useful ROS topics
 * Writing your own scripts
 * Troubleshooting
+* Configure and Install Sawyer simulator
 
 The **Troubleshooting** page contains information regarding the most common errors that occurred during our project and is thus not complete. If your problem cannot be found, you can contact a member of the project's team at the following email address : 
 * Nikesh Lama: nikesh.lama@ntu.ac.uk
