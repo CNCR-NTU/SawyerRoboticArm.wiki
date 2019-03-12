@@ -5,7 +5,7 @@ This wiki will help you on setting the robot correctly, installing the software,
 Go on these pages to find out more about : 
 * Setting the robot
 * Installing the software and setting your workstation
-* Getting the packages running
+* Configuring ROS environment
 * Using the scripts
 * Communication and useful ROS topics
 * Writing your own scripts
